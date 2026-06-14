@@ -1,0 +1,322 @@
+=== cartId = 0 Exception ===
+C:\laragon\www\nexmart\vendor\magento\module-quote\Model\QuoteRepository.php:250 - Magento\Framework\Exception\NoSuchEntityException::singleField
+C:\laragon\www\nexmart\vendor\magento\module-quote\Model\QuoteRepository.php:149 - Magento\Quote\Model\QuoteRepository::loadQuote
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:58 - Magento\Quote\Model\QuoteRepository::get
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:138 - Magento\Quote\Model\QuoteRepository\Interceptor::___callParent
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:153 - Magento\Quote\Model\QuoteRepository\Interceptor::Magento\Framework\Interception\{closure}
+C:\laragon\www\nexmart\generated\code\Magento\Quote\Model\QuoteRepository\Interceptor.php:23 - Magento\Quote\Model\QuoteRepository\Interceptor::___callPlugins
+C:\laragon\www\nexmart\vendor\magento\module-quote\Model\QuoteRepository.php:181 - Magento\Quote\Model\QuoteRepository\Interceptor::get
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:58 - Magento\Quote\Model\QuoteRepository::getActive
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:138 - Magento\Quote\Model\QuoteRepository\Interceptor::___callParent
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:153 - Magento\Quote\Model\QuoteRepository\Interceptor::Magento\Framework\Interception\{closure}
+C:\laragon\www\nexmart\generated\code\Magento\Quote\Model\QuoteRepository\Interceptor.php:41 - Magento\Quote\Model\QuoteRepository\Interceptor::___callPlugins
+C:\laragon\www\nexmart\vendor\magento\module-quote\Model\ShippingMethodManagement.php:263 - Magento\Quote\Model\QuoteRepository\Interceptor::getActive
+C:\laragon\www\nexmart\vendor\magento\module-quote\Model\GuestCart\GuestShippingMethodManagement.php:103 - Magento\Quote\Model\ShippingMethodManagement::estimateByExtendedAddress
+: - Magento\Quote\Model\GuestCart\GuestShippingMethodManagement::estimateByExtendedAddress
+C:\laragon\www\nexmart\vendor\magento\module-webapi\Controller\Rest\SynchronousRequestProcessor.php:95 - ::call_user_func_array
+C:\laragon\www\nexmart\vendor\magento\module-webapi\Controller\Rest.php:201 - Magento\Webapi\Controller\Rest\SynchronousRequestProcessor::process
+C:\laragon\www\nexmart\vendor\magento\framework\App\Http.php:116 - Magento\Webapi\Controller\Rest::dispatch
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:58 - Magento\Framework\App\Http::launch
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:138 - Magento\Framework\App\Http\Interceptor::___callParent
+C:\laragon\www\nexmart\vendor\magento\module-application-performance-monitor\Plugin\ApplicationPerformanceMonitor.php:38 - Magento\Framework\App\Http\Interceptor::Magento\Framework\Interception\{closure}
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:135 - Magento\ApplicationPerformanceMonitor\Plugin\ApplicationPerformanceMonitor::aroundLaunch
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:153 - Magento\Framework\App\Http\Interceptor::Magento\Framework\Interception\{closure}
+C:\laragon\www\nexmart\generated\code\Magento\Framework\App\Http\Interceptor.php:23 - Magento\Framework\App\Http\Interceptor::___callPlugins
+C:\laragon\www\nexmart\vendor\magento\framework\App\Bootstrap.php:264 - Magento\Framework\App\Http\Interceptor::launch
+C:\laragon\www\nexmart\pub\index.php:30 - Magento\Framework\App\Bootstrap::run
+
+
+=== cartId = 0 Exception ===
+C:\laragon\www\nexmart\vendor\magento\module-quote\Model\QuoteRepository.php:250 - Magento\Framework\Exception\NoSuchEntityException::singleField
+C:\laragon\www\nexmart\vendor\magento\module-quote\Model\QuoteRepository.php:149 - Magento\Quote\Model\QuoteRepository::loadQuote
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:58 - Magento\Quote\Model\QuoteRepository::get
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:138 - Magento\Quote\Model\QuoteRepository\Interceptor::___callParent
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:153 - Magento\Quote\Model\QuoteRepository\Interceptor::Magento\Framework\Interception\{closure}
+C:\laragon\www\nexmart\generated\code\Magento\Quote\Model\QuoteRepository\Interceptor.php:23 - Magento\Quote\Model\QuoteRepository\Interceptor::___callPlugins
+C:\laragon\www\nexmart\vendor\magento\module-checkout\Model\Session.php:287 - Magento\Quote\Model\QuoteRepository\Interceptor::get
+C:\laragon\www\nexmart\generated\code\Magento\Checkout\Model\Session\Interceptor.php:50 - Magento\Checkout\Model\Session::getQuote
+C:\laragon\www\nexmart\vendor\magento\module-persistent\Model\QuoteManager.php:199 - Magento\Checkout\Model\Session\Interceptor::getQuote
+C:\laragon\www\nexmart\vendor\magento\module-persistent\Observer\CustomerAuthenticatedEventObserver.php:59 - Magento\Persistent\Model\QuoteManager::expire
+C:\laragon\www\nexmart\vendor\magento\framework\Event\Invoker\InvokerDefault.php:88 - Magento\Persistent\Observer\CustomerAuthenticatedEventObserver::execute
+C:\laragon\www\nexmart\vendor\magento\framework\Event\Invoker\InvokerDefault.php:74 - Magento\Framework\Event\Invoker\InvokerDefault::_callObserverMethod
+C:\laragon\www\nexmart\vendor\magento\framework\Event\Manager.php:65 - Magento\Framework\Event\Invoker\InvokerDefault::dispatch
+C:\laragon\www\nexmart\generated\code\Magento\Framework\Event\Manager\Proxy.php:105 - Magento\Framework\Event\Manager::dispatch
+C:\laragon\www\nexmart\vendor\magento\module-customer\Model\AccountManagement\Authenticate.php:107 - Magento\Framework\Event\Manager\Proxy::dispatch
+C:\laragon\www\nexmart\vendor\magento\module-customer\Model\AccountManagement.php:632 - Magento\Customer\Model\AccountManagement\Authenticate::execute
+C:\laragon\www\nexmart\generated\code\Magento\Customer\Model\AccountManagement\Interceptor.php:50 - Magento\Customer\Model\AccountManagement::authenticate
+C:\laragon\www\nexmart\vendor\magento\module-customer\Controller\Ajax\Login.php:189 - Magento\Customer\Model\AccountManagement\Interceptor::authenticate
+C:\laragon\www\nexmart\vendor\magento\framework\App\Action\Action.php:111 - Magento\Customer\Controller\Ajax\Login::execute
+C:\laragon\www\nexmart\vendor\magento\framework\App\FrontController.php:245 - Magento\Framework\App\Action\Action::dispatch
+C:\laragon\www\nexmart\vendor\magento\framework\App\FrontController.php:212 - Magento\Framework\App\FrontController::getActionResponse
+C:\laragon\www\nexmart\vendor\magento\framework\App\FrontController.php:146 - Magento\Framework\App\FrontController::processRequest
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:58 - Magento\Framework\App\FrontController::dispatch
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:138 - Magento\Framework\App\FrontController\Interceptor::___callParent
+C:\laragon\www\nexmart\vendor\magento\module-store\App\FrontController\Plugin\RequestPreprocessor.php:99 - Magento\Framework\App\FrontController\Interceptor::Magento\Framework\Interception\{closure}
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:135 - Magento\Store\App\FrontController\Plugin\RequestPreprocessor::aroundDispatch
+C:\laragon\www\nexmart\vendor\magento\module-page-cache\Model\App\FrontController\BuiltinPlugin.php:76 - Magento\Framework\App\FrontController\Interceptor::Magento\Framework\Interception\{closure}
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:135 - Magento\PageCache\Model\App\FrontController\BuiltinPlugin::aroundDispatch
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:153 - Magento\Framework\App\FrontController\Interceptor::Magento\Framework\Interception\{closure}
+C:\laragon\www\nexmart\generated\code\Magento\Framework\App\FrontController\Interceptor.php:23 - Magento\Framework\App\FrontController\Interceptor::___callPlugins
+C:\laragon\www\nexmart\vendor\magento\framework\App\Http.php:116 - Magento\Framework\App\FrontController\Interceptor::dispatch
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:58 - Magento\Framework\App\Http::launch
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:138 - Magento\Framework\App\Http\Interceptor::___callParent
+C:\laragon\www\nexmart\vendor\magento\module-application-performance-monitor\Plugin\ApplicationPerformanceMonitor.php:38 - Magento\Framework\App\Http\Interceptor::Magento\Framework\Interception\{closure}
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:135 - Magento\ApplicationPerformanceMonitor\Plugin\ApplicationPerformanceMonitor::aroundLaunch
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:153 - Magento\Framework\App\Http\Interceptor::Magento\Framework\Interception\{closure}
+C:\laragon\www\nexmart\generated\code\Magento\Framework\App\Http\Interceptor.php:23 - Magento\Framework\App\Http\Interceptor::___callPlugins
+C:\laragon\www\nexmart\vendor\magento\framework\App\Bootstrap.php:264 - Magento\Framework\App\Http\Interceptor::launch
+C:\laragon\www\nexmart\pub\index.php:30 - Magento\Framework\App\Bootstrap::run
+
+
+=== cartId = 0 Exception ===
+C:\laragon\www\nexmart\vendor\magento\module-quote\Model\QuoteRepository.php:250 - Magento\Framework\Exception\NoSuchEntityException::singleField
+C:\laragon\www\nexmart\vendor\magento\module-quote\Model\QuoteRepository.php:149 - Magento\Quote\Model\QuoteRepository::loadQuote
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:58 - Magento\Quote\Model\QuoteRepository::get
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:138 - Magento\Quote\Model\QuoteRepository\Interceptor::___callParent
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:153 - Magento\Quote\Model\QuoteRepository\Interceptor::Magento\Framework\Interception\{closure}
+C:\laragon\www\nexmart\generated\code\Magento\Quote\Model\QuoteRepository\Interceptor.php:23 - Magento\Quote\Model\QuoteRepository\Interceptor::___callPlugins
+C:\laragon\www\nexmart\vendor\magento\module-quote\Model\QuoteRepository.php:181 - Magento\Quote\Model\QuoteRepository\Interceptor::get
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:58 - Magento\Quote\Model\QuoteRepository::getActive
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:138 - Magento\Quote\Model\QuoteRepository\Interceptor::___callParent
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:153 - Magento\Quote\Model\QuoteRepository\Interceptor::Magento\Framework\Interception\{closure}
+C:\laragon\www\nexmart\generated\code\Magento\Quote\Model\QuoteRepository\Interceptor.php:41 - Magento\Quote\Model\QuoteRepository\Interceptor::___callPlugins
+C:\laragon\www\nexmart\vendor\magento\module-quote\Model\ShippingMethodManagement.php:263 - Magento\Quote\Model\QuoteRepository\Interceptor::getActive
+C:\laragon\www\nexmart\vendor\magento\module-quote\Model\GuestCart\GuestShippingMethodManagement.php:103 - Magento\Quote\Model\ShippingMethodManagement::estimateByExtendedAddress
+: - Magento\Quote\Model\GuestCart\GuestShippingMethodManagement::estimateByExtendedAddress
+C:\laragon\www\nexmart\vendor\magento\module-webapi\Controller\Rest\SynchronousRequestProcessor.php:95 - ::call_user_func_array
+C:\laragon\www\nexmart\vendor\magento\module-webapi\Controller\Rest.php:201 - Magento\Webapi\Controller\Rest\SynchronousRequestProcessor::process
+C:\laragon\www\nexmart\vendor\magento\framework\App\Http.php:116 - Magento\Webapi\Controller\Rest::dispatch
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:58 - Magento\Framework\App\Http::launch
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:138 - Magento\Framework\App\Http\Interceptor::___callParent
+C:\laragon\www\nexmart\vendor\magento\module-application-performance-monitor\Plugin\ApplicationPerformanceMonitor.php:38 - Magento\Framework\App\Http\Interceptor::Magento\Framework\Interception\{closure}
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:135 - Magento\ApplicationPerformanceMonitor\Plugin\ApplicationPerformanceMonitor::aroundLaunch
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:153 - Magento\Framework\App\Http\Interceptor::Magento\Framework\Interception\{closure}
+C:\laragon\www\nexmart\generated\code\Magento\Framework\App\Http\Interceptor.php:23 - Magento\Framework\App\Http\Interceptor::___callPlugins
+C:\laragon\www\nexmart\vendor\magento\framework\App\Bootstrap.php:264 - Magento\Framework\App\Http\Interceptor::launch
+C:\laragon\www\nexmart\pub\index.php:30 - Magento\Framework\App\Bootstrap::run
+
+
+=== cartId = 0 Exception ===
+C:\laragon\www\nexmart\vendor\magento\module-quote\Model\QuoteRepository.php:250 - Magento\Framework\Exception\NoSuchEntityException::singleField
+C:\laragon\www\nexmart\vendor\magento\module-quote\Model\QuoteRepository.php:149 - Magento\Quote\Model\QuoteRepository::loadQuote
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:58 - Magento\Quote\Model\QuoteRepository::get
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:138 - Magento\Quote\Model\QuoteRepository\Interceptor::___callParent
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:153 - Magento\Quote\Model\QuoteRepository\Interceptor::Magento\Framework\Interception\{closure}
+C:\laragon\www\nexmart\generated\code\Magento\Quote\Model\QuoteRepository\Interceptor.php:23 - Magento\Quote\Model\QuoteRepository\Interceptor::___callPlugins
+C:\laragon\www\nexmart\vendor\magento\module-quote\Model\QuoteRepository.php:181 - Magento\Quote\Model\QuoteRepository\Interceptor::get
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:58 - Magento\Quote\Model\QuoteRepository::getActive
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:138 - Magento\Quote\Model\QuoteRepository\Interceptor::___callParent
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:153 - Magento\Quote\Model\QuoteRepository\Interceptor::Magento\Framework\Interception\{closure}
+C:\laragon\www\nexmart\generated\code\Magento\Quote\Model\QuoteRepository\Interceptor.php:41 - Magento\Quote\Model\QuoteRepository\Interceptor::___callPlugins
+C:\laragon\www\nexmart\vendor\magento\module-quote\Model\ShippingMethodManagement.php:263 - Magento\Quote\Model\QuoteRepository\Interceptor::getActive
+C:\laragon\www\nexmart\vendor\magento\module-quote\Model\GuestCart\GuestShippingMethodManagement.php:103 - Magento\Quote\Model\ShippingMethodManagement::estimateByExtendedAddress
+: - Magento\Quote\Model\GuestCart\GuestShippingMethodManagement::estimateByExtendedAddress
+C:\laragon\www\nexmart\vendor\magento\module-webapi\Controller\Rest\SynchronousRequestProcessor.php:95 - ::call_user_func_array
+C:\laragon\www\nexmart\vendor\magento\module-webapi\Controller\Rest.php:201 - Magento\Webapi\Controller\Rest\SynchronousRequestProcessor::process
+C:\laragon\www\nexmart\vendor\magento\framework\App\Http.php:116 - Magento\Webapi\Controller\Rest::dispatch
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:58 - Magento\Framework\App\Http::launch
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:138 - Magento\Framework\App\Http\Interceptor::___callParent
+C:\laragon\www\nexmart\vendor\magento\module-application-performance-monitor\Plugin\ApplicationPerformanceMonitor.php:38 - Magento\Framework\App\Http\Interceptor::Magento\Framework\Interception\{closure}
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:135 - Magento\ApplicationPerformanceMonitor\Plugin\ApplicationPerformanceMonitor::aroundLaunch
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:153 - Magento\Framework\App\Http\Interceptor::Magento\Framework\Interception\{closure}
+C:\laragon\www\nexmart\generated\code\Magento\Framework\App\Http\Interceptor.php:23 - Magento\Framework\App\Http\Interceptor::___callPlugins
+C:\laragon\www\nexmart\vendor\magento\framework\App\Bootstrap.php:264 - Magento\Framework\App\Http\Interceptor::launch
+C:\laragon\www\nexmart\pub\index.php:30 - Magento\Framework\App\Bootstrap::run
+
+
+=== cartId = 0 Exception ===
+C:\laragon\www\nexmart\vendor\magento\module-quote\Model\QuoteRepository.php:250 - Magento\Framework\Exception\NoSuchEntityException::singleField
+C:\laragon\www\nexmart\vendor\magento\module-quote\Model\QuoteRepository.php:149 - Magento\Quote\Model\QuoteRepository::loadQuote
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:58 - Magento\Quote\Model\QuoteRepository::get
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:138 - Magento\Quote\Model\QuoteRepository\Interceptor::___callParent
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:153 - Magento\Quote\Model\QuoteRepository\Interceptor::Magento\Framework\Interception\{closure}
+C:\laragon\www\nexmart\generated\code\Magento\Quote\Model\QuoteRepository\Interceptor.php:23 - Magento\Quote\Model\QuoteRepository\Interceptor::___callPlugins
+C:\laragon\www\nexmart\vendor\magento\module-quote\Model\QuoteRepository.php:181 - Magento\Quote\Model\QuoteRepository\Interceptor::get
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:58 - Magento\Quote\Model\QuoteRepository::getActive
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:138 - Magento\Quote\Model\QuoteRepository\Interceptor::___callParent
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:153 - Magento\Quote\Model\QuoteRepository\Interceptor::Magento\Framework\Interception\{closure}
+C:\laragon\www\nexmart\generated\code\Magento\Quote\Model\QuoteRepository\Interceptor.php:41 - Magento\Quote\Model\QuoteRepository\Interceptor::___callPlugins
+C:\laragon\www\nexmart\vendor\magento\module-quote\Model\ShippingMethodManagement.php:263 - Magento\Quote\Model\QuoteRepository\Interceptor::getActive
+C:\laragon\www\nexmart\vendor\magento\module-quote\Model\GuestCart\GuestShippingMethodManagement.php:103 - Magento\Quote\Model\ShippingMethodManagement::estimateByExtendedAddress
+: - Magento\Quote\Model\GuestCart\GuestShippingMethodManagement::estimateByExtendedAddress
+C:\laragon\www\nexmart\vendor\magento\module-webapi\Controller\Rest\SynchronousRequestProcessor.php:95 - ::call_user_func_array
+C:\laragon\www\nexmart\vendor\magento\module-webapi\Controller\Rest.php:201 - Magento\Webapi\Controller\Rest\SynchronousRequestProcessor::process
+C:\laragon\www\nexmart\vendor\magento\framework\App\Http.php:116 - Magento\Webapi\Controller\Rest::dispatch
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:58 - Magento\Framework\App\Http::launch
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:138 - Magento\Framework\App\Http\Interceptor::___callParent
+C:\laragon\www\nexmart\vendor\magento\module-application-performance-monitor\Plugin\ApplicationPerformanceMonitor.php:38 - Magento\Framework\App\Http\Interceptor::Magento\Framework\Interception\{closure}
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:135 - Magento\ApplicationPerformanceMonitor\Plugin\ApplicationPerformanceMonitor::aroundLaunch
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:153 - Magento\Framework\App\Http\Interceptor::Magento\Framework\Interception\{closure}
+C:\laragon\www\nexmart\generated\code\Magento\Framework\App\Http\Interceptor.php:23 - Magento\Framework\App\Http\Interceptor::___callPlugins
+C:\laragon\www\nexmart\vendor\magento\framework\App\Bootstrap.php:264 - Magento\Framework\App\Http\Interceptor::launch
+C:\laragon\www\nexmart\pub\index.php:30 - Magento\Framework\App\Bootstrap::run
+
+
+=== cartId = 0 Exception ===
+C:\laragon\www\nexmart\vendor\magento\module-quote\Model\QuoteRepository.php:250 - Magento\Framework\Exception\NoSuchEntityException::singleField
+C:\laragon\www\nexmart\vendor\magento\module-quote\Model\QuoteRepository.php:149 - Magento\Quote\Model\QuoteRepository::loadQuote
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:58 - Magento\Quote\Model\QuoteRepository::get
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:138 - Magento\Quote\Model\QuoteRepository\Interceptor::___callParent
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:153 - Magento\Quote\Model\QuoteRepository\Interceptor::Magento\Framework\Interception\{closure}
+C:\laragon\www\nexmart\generated\code\Magento\Quote\Model\QuoteRepository\Interceptor.php:23 - Magento\Quote\Model\QuoteRepository\Interceptor::___callPlugins
+C:\laragon\www\nexmart\vendor\magento\module-quote\Model\QuoteRepository.php:181 - Magento\Quote\Model\QuoteRepository\Interceptor::get
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:58 - Magento\Quote\Model\QuoteRepository::getActive
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:138 - Magento\Quote\Model\QuoteRepository\Interceptor::___callParent
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:153 - Magento\Quote\Model\QuoteRepository\Interceptor::Magento\Framework\Interception\{closure}
+C:\laragon\www\nexmart\generated\code\Magento\Quote\Model\QuoteRepository\Interceptor.php:41 - Magento\Quote\Model\QuoteRepository\Interceptor::___callPlugins
+C:\laragon\www\nexmart\vendor\magento\module-quote\Model\ShippingMethodManagement.php:263 - Magento\Quote\Model\QuoteRepository\Interceptor::getActive
+C:\laragon\www\nexmart\vendor\magento\module-quote\Model\GuestCart\GuestShippingMethodManagement.php:103 - Magento\Quote\Model\ShippingMethodManagement::estimateByExtendedAddress
+: - Magento\Quote\Model\GuestCart\GuestShippingMethodManagement::estimateByExtendedAddress
+C:\laragon\www\nexmart\vendor\magento\module-webapi\Controller\Rest\SynchronousRequestProcessor.php:95 - ::call_user_func_array
+C:\laragon\www\nexmart\vendor\magento\module-webapi\Controller\Rest.php:201 - Magento\Webapi\Controller\Rest\SynchronousRequestProcessor::process
+C:\laragon\www\nexmart\vendor\magento\framework\App\Http.php:116 - Magento\Webapi\Controller\Rest::dispatch
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:58 - Magento\Framework\App\Http::launch
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:138 - Magento\Framework\App\Http\Interceptor::___callParent
+C:\laragon\www\nexmart\vendor\magento\module-application-performance-monitor\Plugin\ApplicationPerformanceMonitor.php:38 - Magento\Framework\App\Http\Interceptor::Magento\Framework\Interception\{closure}
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:135 - Magento\ApplicationPerformanceMonitor\Plugin\ApplicationPerformanceMonitor::aroundLaunch
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:153 - Magento\Framework\App\Http\Interceptor::Magento\Framework\Interception\{closure}
+C:\laragon\www\nexmart\generated\code\Magento\Framework\App\Http\Interceptor.php:23 - Magento\Framework\App\Http\Interceptor::___callPlugins
+C:\laragon\www\nexmart\vendor\magento\framework\App\Bootstrap.php:264 - Magento\Framework\App\Http\Interceptor::launch
+C:\laragon\www\nexmart\pub\index.php:30 - Magento\Framework\App\Bootstrap::run
+
+
+=== cartId = 0 Exception ===
+C:\laragon\www\nexmart\vendor\magento\module-quote\Model\QuoteRepository.php:250 - Magento\Framework\Exception\NoSuchEntityException::singleField
+C:\laragon\www\nexmart\vendor\magento\module-quote\Model\QuoteRepository.php:149 - Magento\Quote\Model\QuoteRepository::loadQuote
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:58 - Magento\Quote\Model\QuoteRepository::get
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:138 - Magento\Quote\Model\QuoteRepository\Interceptor::___callParent
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:153 - Magento\Quote\Model\QuoteRepository\Interceptor::Magento\Framework\Interception\{closure}
+C:\laragon\www\nexmart\generated\code\Magento\Quote\Model\QuoteRepository\Interceptor.php:23 - Magento\Quote\Model\QuoteRepository\Interceptor::___callPlugins
+C:\laragon\www\nexmart\vendor\magento\module-quote\Model\QuoteRepository.php:181 - Magento\Quote\Model\QuoteRepository\Interceptor::get
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:58 - Magento\Quote\Model\QuoteRepository::getActive
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:138 - Magento\Quote\Model\QuoteRepository\Interceptor::___callParent
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:153 - Magento\Quote\Model\QuoteRepository\Interceptor::Magento\Framework\Interception\{closure}
+C:\laragon\www\nexmart\generated\code\Magento\Quote\Model\QuoteRepository\Interceptor.php:41 - Magento\Quote\Model\QuoteRepository\Interceptor::___callPlugins
+C:\laragon\www\nexmart\vendor\magento\module-quote\Model\ShippingMethodManagement.php:263 - Magento\Quote\Model\QuoteRepository\Interceptor::getActive
+C:\laragon\www\nexmart\vendor\magento\module-quote\Model\GuestCart\GuestShippingMethodManagement.php:103 - Magento\Quote\Model\ShippingMethodManagement::estimateByExtendedAddress
+: - Magento\Quote\Model\GuestCart\GuestShippingMethodManagement::estimateByExtendedAddress
+C:\laragon\www\nexmart\vendor\magento\module-webapi\Controller\Rest\SynchronousRequestProcessor.php:95 - ::call_user_func_array
+C:\laragon\www\nexmart\vendor\magento\module-webapi\Controller\Rest.php:201 - Magento\Webapi\Controller\Rest\SynchronousRequestProcessor::process
+C:\laragon\www\nexmart\vendor\magento\framework\App\Http.php:116 - Magento\Webapi\Controller\Rest::dispatch
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:58 - Magento\Framework\App\Http::launch
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:138 - Magento\Framework\App\Http\Interceptor::___callParent
+C:\laragon\www\nexmart\vendor\magento\module-application-performance-monitor\Plugin\ApplicationPerformanceMonitor.php:38 - Magento\Framework\App\Http\Interceptor::Magento\Framework\Interception\{closure}
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:135 - Magento\ApplicationPerformanceMonitor\Plugin\ApplicationPerformanceMonitor::aroundLaunch
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:153 - Magento\Framework\App\Http\Interceptor::Magento\Framework\Interception\{closure}
+C:\laragon\www\nexmart\generated\code\Magento\Framework\App\Http\Interceptor.php:23 - Magento\Framework\App\Http\Interceptor::___callPlugins
+C:\laragon\www\nexmart\vendor\magento\framework\App\Bootstrap.php:264 - Magento\Framework\App\Http\Interceptor::launch
+C:\laragon\www\nexmart\pub\index.php:30 - Magento\Framework\App\Bootstrap::run
+
+
+=== cartId = 0 Exception ===
+C:\laragon\www\nexmart\vendor\magento\module-quote\Model\QuoteRepository.php:250 - Magento\Framework\Exception\NoSuchEntityException::singleField
+C:\laragon\www\nexmart\vendor\magento\module-quote\Model\QuoteRepository.php:149 - Magento\Quote\Model\QuoteRepository::loadQuote
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:58 - Magento\Quote\Model\QuoteRepository::get
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:138 - Magento\Quote\Model\QuoteRepository\Interceptor::___callParent
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:153 - Magento\Quote\Model\QuoteRepository\Interceptor::Magento\Framework\Interception\{closure}
+C:\laragon\www\nexmart\generated\code\Magento\Quote\Model\QuoteRepository\Interceptor.php:23 - Magento\Quote\Model\QuoteRepository\Interceptor::___callPlugins
+C:\laragon\www\nexmart\vendor\magento\module-quote\Model\QuoteRepository.php:181 - Magento\Quote\Model\QuoteRepository\Interceptor::get
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:58 - Magento\Quote\Model\QuoteRepository::getActive
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:138 - Magento\Quote\Model\QuoteRepository\Interceptor::___callParent
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:153 - Magento\Quote\Model\QuoteRepository\Interceptor::Magento\Framework\Interception\{closure}
+C:\laragon\www\nexmart\generated\code\Magento\Quote\Model\QuoteRepository\Interceptor.php:41 - Magento\Quote\Model\QuoteRepository\Interceptor::___callPlugins
+C:\laragon\www\nexmart\vendor\magento\module-quote\Model\ShippingMethodManagement.php:263 - Magento\Quote\Model\QuoteRepository\Interceptor::getActive
+C:\laragon\www\nexmart\vendor\magento\module-quote\Model\GuestCart\GuestShippingMethodManagement.php:103 - Magento\Quote\Model\ShippingMethodManagement::estimateByExtendedAddress
+: - Magento\Quote\Model\GuestCart\GuestShippingMethodManagement::estimateByExtendedAddress
+C:\laragon\www\nexmart\vendor\magento\module-webapi\Controller\Rest\SynchronousRequestProcessor.php:95 - ::call_user_func_array
+C:\laragon\www\nexmart\vendor\magento\module-webapi\Controller\Rest.php:201 - Magento\Webapi\Controller\Rest\SynchronousRequestProcessor::process
+C:\laragon\www\nexmart\vendor\magento\framework\App\Http.php:116 - Magento\Webapi\Controller\Rest::dispatch
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:58 - Magento\Framework\App\Http::launch
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:138 - Magento\Framework\App\Http\Interceptor::___callParent
+C:\laragon\www\nexmart\vendor\magento\module-application-performance-monitor\Plugin\ApplicationPerformanceMonitor.php:38 - Magento\Framework\App\Http\Interceptor::Magento\Framework\Interception\{closure}
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:135 - Magento\ApplicationPerformanceMonitor\Plugin\ApplicationPerformanceMonitor::aroundLaunch
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:153 - Magento\Framework\App\Http\Interceptor::Magento\Framework\Interception\{closure}
+C:\laragon\www\nexmart\generated\code\Magento\Framework\App\Http\Interceptor.php:23 - Magento\Framework\App\Http\Interceptor::___callPlugins
+C:\laragon\www\nexmart\vendor\magento\framework\App\Bootstrap.php:264 - Magento\Framework\App\Http\Interceptor::launch
+C:\laragon\www\nexmart\pub\index.php:30 - Magento\Framework\App\Bootstrap::run
+
+
+=== cartId = 0 Exception ===
+C:\laragon\www\nexmart\vendor\magento\module-quote\Model\QuoteRepository.php:250 - Magento\Framework\Exception\NoSuchEntityException::singleField
+C:\laragon\www\nexmart\vendor\magento\module-quote\Model\QuoteRepository.php:149 - Magento\Quote\Model\QuoteRepository::loadQuote
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:58 - Magento\Quote\Model\QuoteRepository::get
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:138 - Magento\Quote\Model\QuoteRepository\Interceptor::___callParent
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:153 - Magento\Quote\Model\QuoteRepository\Interceptor::Magento\Framework\Interception\{closure}
+C:\laragon\www\nexmart\generated\code\Magento\Quote\Model\QuoteRepository\Interceptor.php:23 - Magento\Quote\Model\QuoteRepository\Interceptor::___callPlugins
+C:\laragon\www\nexmart\vendor\magento\module-quote\Model\QuoteRepository.php:181 - Magento\Quote\Model\QuoteRepository\Interceptor::get
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:58 - Magento\Quote\Model\QuoteRepository::getActive
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:138 - Magento\Quote\Model\QuoteRepository\Interceptor::___callParent
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:153 - Magento\Quote\Model\QuoteRepository\Interceptor::Magento\Framework\Interception\{closure}
+C:\laragon\www\nexmart\generated\code\Magento\Quote\Model\QuoteRepository\Interceptor.php:41 - Magento\Quote\Model\QuoteRepository\Interceptor::___callPlugins
+C:\laragon\www\nexmart\vendor\magento\module-quote\Model\ShippingMethodManagement.php:263 - Magento\Quote\Model\QuoteRepository\Interceptor::getActive
+C:\laragon\www\nexmart\vendor\magento\module-quote\Model\GuestCart\GuestShippingMethodManagement.php:103 - Magento\Quote\Model\ShippingMethodManagement::estimateByExtendedAddress
+: - Magento\Quote\Model\GuestCart\GuestShippingMethodManagement::estimateByExtendedAddress
+C:\laragon\www\nexmart\vendor\magento\module-webapi\Controller\Rest\SynchronousRequestProcessor.php:95 - ::call_user_func_array
+C:\laragon\www\nexmart\vendor\magento\module-webapi\Controller\Rest.php:201 - Magento\Webapi\Controller\Rest\SynchronousRequestProcessor::process
+C:\laragon\www\nexmart\vendor\magento\framework\App\Http.php:116 - Magento\Webapi\Controller\Rest::dispatch
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:58 - Magento\Framework\App\Http::launch
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:138 - Magento\Framework\App\Http\Interceptor::___callParent
+C:\laragon\www\nexmart\vendor\magento\module-application-performance-monitor\Plugin\ApplicationPerformanceMonitor.php:38 - Magento\Framework\App\Http\Interceptor::Magento\Framework\Interception\{closure}
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:135 - Magento\ApplicationPerformanceMonitor\Plugin\ApplicationPerformanceMonitor::aroundLaunch
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:153 - Magento\Framework\App\Http\Interceptor::Magento\Framework\Interception\{closure}
+C:\laragon\www\nexmart\generated\code\Magento\Framework\App\Http\Interceptor.php:23 - Magento\Framework\App\Http\Interceptor::___callPlugins
+C:\laragon\www\nexmart\vendor\magento\framework\App\Bootstrap.php:264 - Magento\Framework\App\Http\Interceptor::launch
+C:\laragon\www\nexmart\pub\index.php:30 - Magento\Framework\App\Bootstrap::run
+
+
+=== cartId = 0 Exception ===
+C:\laragon\www\nexmart\vendor\magento\module-quote\Model\QuoteRepository.php:250 - Magento\Framework\Exception\NoSuchEntityException::singleField
+C:\laragon\www\nexmart\vendor\magento\module-quote\Model\QuoteRepository.php:149 - Magento\Quote\Model\QuoteRepository::loadQuote
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:58 - Magento\Quote\Model\QuoteRepository::get
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:138 - Magento\Quote\Model\QuoteRepository\Interceptor::___callParent
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:153 - Magento\Quote\Model\QuoteRepository\Interceptor::Magento\Framework\Interception\{closure}
+C:\laragon\www\nexmart\generated\code\Magento\Quote\Model\QuoteRepository\Interceptor.php:23 - Magento\Quote\Model\QuoteRepository\Interceptor::___callPlugins
+C:\laragon\www\nexmart\vendor\magento\module-quote\Model\QuoteRepository.php:181 - Magento\Quote\Model\QuoteRepository\Interceptor::get
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:58 - Magento\Quote\Model\QuoteRepository::getActive
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:138 - Magento\Quote\Model\QuoteRepository\Interceptor::___callParent
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:153 - Magento\Quote\Model\QuoteRepository\Interceptor::Magento\Framework\Interception\{closure}
+C:\laragon\www\nexmart\generated\code\Magento\Quote\Model\QuoteRepository\Interceptor.php:41 - Magento\Quote\Model\QuoteRepository\Interceptor::___callPlugins
+C:\laragon\www\nexmart\vendor\magento\module-quote\Model\ShippingMethodManagement.php:263 - Magento\Quote\Model\QuoteRepository\Interceptor::getActive
+C:\laragon\www\nexmart\vendor\magento\module-quote\Model\GuestCart\GuestShippingMethodManagement.php:103 - Magento\Quote\Model\ShippingMethodManagement::estimateByExtendedAddress
+: - Magento\Quote\Model\GuestCart\GuestShippingMethodManagement::estimateByExtendedAddress
+C:\laragon\www\nexmart\vendor\magento\module-webapi\Controller\Rest\SynchronousRequestProcessor.php:95 - ::call_user_func_array
+C:\laragon\www\nexmart\vendor\magento\module-webapi\Controller\Rest.php:201 - Magento\Webapi\Controller\Rest\SynchronousRequestProcessor::process
+C:\laragon\www\nexmart\vendor\magento\framework\App\Http.php:116 - Magento\Webapi\Controller\Rest::dispatch
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:58 - Magento\Framework\App\Http::launch
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:138 - Magento\Framework\App\Http\Interceptor::___callParent
+C:\laragon\www\nexmart\vendor\magento\module-application-performance-monitor\Plugin\ApplicationPerformanceMonitor.php:38 - Magento\Framework\App\Http\Interceptor::Magento\Framework\Interception\{closure}
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:135 - Magento\ApplicationPerformanceMonitor\Plugin\ApplicationPerformanceMonitor::aroundLaunch
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:153 - Magento\Framework\App\Http\Interceptor::Magento\Framework\Interception\{closure}
+C:\laragon\www\nexmart\generated\code\Magento\Framework\App\Http\Interceptor.php:23 - Magento\Framework\App\Http\Interceptor::___callPlugins
+C:\laragon\www\nexmart\vendor\magento\framework\App\Bootstrap.php:264 - Magento\Framework\App\Http\Interceptor::launch
+C:\laragon\www\nexmart\pub\index.php:30 - Magento\Framework\App\Bootstrap::run
+
+
+=== cartId = 0 Exception ===
+C:\laragon\www\nexmart\vendor\magento\module-quote\Model\QuoteRepository.php:250 - Magento\Framework\Exception\NoSuchEntityException::singleField
+C:\laragon\www\nexmart\vendor\magento\module-quote\Model\QuoteRepository.php:149 - Magento\Quote\Model\QuoteRepository::loadQuote
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:58 - Magento\Quote\Model\QuoteRepository::get
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:138 - Magento\Quote\Model\QuoteRepository\Interceptor::___callParent
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:153 - Magento\Quote\Model\QuoteRepository\Interceptor::Magento\Framework\Interception\{closure}
+C:\laragon\www\nexmart\generated\code\Magento\Quote\Model\QuoteRepository\Interceptor.php:23 - Magento\Quote\Model\QuoteRepository\Interceptor::___callPlugins
+C:\laragon\www\nexmart\vendor\magento\module-quote\Model\QuoteRepository.php:181 - Magento\Quote\Model\QuoteRepository\Interceptor::get
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:58 - Magento\Quote\Model\QuoteRepository::getActive
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:138 - Magento\Quote\Model\QuoteRepository\Interceptor::___callParent
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:153 - Magento\Quote\Model\QuoteRepository\Interceptor::Magento\Framework\Interception\{closure}
+C:\laragon\www\nexmart\generated\code\Magento\Quote\Model\QuoteRepository\Interceptor.php:41 - Magento\Quote\Model\QuoteRepository\Interceptor::___callPlugins
+C:\laragon\www\nexmart\vendor\magento\module-quote\Model\ShippingMethodManagement.php:263 - Magento\Quote\Model\QuoteRepository\Interceptor::getActive
+C:\laragon\www\nexmart\vendor\magento\module-quote\Model\GuestCart\GuestShippingMethodManagement.php:103 - Magento\Quote\Model\ShippingMethodManagement::estimateByExtendedAddress
+: - Magento\Quote\Model\GuestCart\GuestShippingMethodManagement::estimateByExtendedAddress
+C:\laragon\www\nexmart\vendor\magento\module-webapi\Controller\Rest\SynchronousRequestProcessor.php:95 - ::call_user_func_array
+C:\laragon\www\nexmart\vendor\magento\module-webapi\Controller\Rest.php:201 - Magento\Webapi\Controller\Rest\SynchronousRequestProcessor::process
+C:\laragon\www\nexmart\vendor\magento\framework\App\Http.php:116 - Magento\Webapi\Controller\Rest::dispatch
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:58 - Magento\Framework\App\Http::launch
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:138 - Magento\Framework\App\Http\Interceptor::___callParent
+C:\laragon\www\nexmart\vendor\magento\module-application-performance-monitor\Plugin\ApplicationPerformanceMonitor.php:38 - Magento\Framework\App\Http\Interceptor::Magento\Framework\Interception\{closure}
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:135 - Magento\ApplicationPerformanceMonitor\Plugin\ApplicationPerformanceMonitor::aroundLaunch
+C:\laragon\www\nexmart\vendor\magento\framework\Interception\Interceptor.php:153 - Magento\Framework\App\Http\Interceptor::Magento\Framework\Interception\{closure}
+C:\laragon\www\nexmart\generated\code\Magento\Framework\App\Http\Interceptor.php:23 - Magento\Framework\App\Http\Interceptor::___callPlugins
+C:\laragon\www\nexmart\vendor\magento\framework\App\Bootstrap.php:264 - Magento\Framework\App\Http\Interceptor::launch
+C:\laragon\www\nexmart\pub\index.php:30 - Magento\Framework\App\Bootstrap::run
+
+

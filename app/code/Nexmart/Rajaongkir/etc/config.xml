@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Store:etc/config.xsd">
+    <default>
+        <carriers>
+            <rajaongkir>
+                <active>0</active>
+                <title>RajaOngkir Shipping</title>
+                <name>Kurir Lokal Indonesia</name>
+                <model>Nexmart\Rajaongkir\Model\Carrier\Rajaongkir</model>
+                <account_type>starter</account_type>
+                <api_key></api_key>
+                <origin_city>457</origin_city> <!-- Kota Tangerang Selatan -->
+                <allowed_couriers>jne,pos,tiki</allowed_couriers>
+                <sort_order>10</sort_order>
+            </rajaongkir>
+        </carriers>
+    </default>
+</config>

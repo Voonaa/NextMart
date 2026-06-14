@@ -1,0 +1,256 @@
+<style>
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap");
+
+.nx * { box-sizing: border-box; margin: 0; padding: 0; }
+.nx { font-family: "Inter", sans-serif; color: #222; }
+.nx a { text-decoration: none; }
+
+.nx .btn-gold { display:inline-flex;align-items:center;gap:8px;background:#C9954A;color:#1C3D35;padding:13px 28px;border-radius:30px;font-weight:700;font-size:14px;box-shadow:0 4px 18px rgba(201,149,74,.35);transition:transform .2s,background .2s; }
+.nx .btn-gold:hover { background:#b5843c;transform:translateY(-2px);color:#1C3D35; }
+.nx .btn-outline { display:inline-flex;align-items:center;gap:8px;background:transparent;color:#C9954A;padding:13px 28px;border-radius:30px;font-weight:700;font-size:14px;border:2px solid #C9954A;transition:transform .2s,background .2s; }
+.nx .btn-outline:hover { background:rgba(201,149,74,.1);transform:translateY(-2px);color:#C9954A; }
+
+.nx .sec-head { text-align:center;margin-bottom:36px; }
+.nx .sec-tag { display:inline-block;background:rgba(201,149,74,.12);color:#C9954A;padding:5px 16px;border-radius:20px;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;margin-bottom:10px; }
+.nx .sec-head h2 { font-size:28px;font-weight:800;color:#1C3D35;margin-bottom:8px; }
+.nx .sec-head p { color:#888;font-size:14px;line-height:1.6;max-width:500px;margin:0 auto; }
+.nx section { margin-bottom:60px; }
+
+/* Hero */
+.nx-hero { background:linear-gradient(135deg,#1C3D35 0%,#0e2318 100%);border-radius:24px;padding:70px 40px;color:white;text-align:center;position:relative;overflow:hidden;box-shadow:0 16px 50px rgba(28,61,53,.3);margin-bottom:60px; }
+.nx-hero::before { content:"";position:absolute;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,rgba(201,149,74,.12) 0%,transparent 70%);top:-80px;left:-80px;pointer-events:none; }
+.nx-hero .badge { display:inline-block;background:#C9954A;color:#1C3D35;padding:6px 20px;border-radius:30px;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:2px;margin-bottom:22px; }
+.nx-hero h1 { font-size:46px;font-weight:900;line-height:1.15;color:#fff;margin-bottom:18px;position:relative;z-index:1; }
+.nx-hero h1 span { color:#C9954A; }
+.nx-hero p { font-size:16px;color:rgba(255,255,255,.75);max-width:580px;margin:0 auto 32px;line-height:1.8;position:relative;z-index:1; }
+.nx-hero-btns { display:flex;gap:14px;justify-content:center;flex-wrap:wrap;position:relative;z-index:1; }
+.nx-hero-stats { display:flex;gap:40px;justify-content:center;flex-wrap:wrap;margin-top:40px;padding-top:30px;border-top:1px solid rgba(255,255,255,.1);position:relative;z-index:1; }
+.nx-hero-stats .stat-num { font-size:28px;font-weight:900;color:#C9954A;line-height:1; }
+.nx-hero-stats .stat-lbl { font-size:12px;color:rgba(255,255,255,.6);margin-top:4px; }
+
+/* Category Grid */
+.nx-cat-grid { display:grid;grid-template-columns:repeat(2,1fr);gap:16px; }
+@media (min-width:600px) { .nx-cat-grid { grid-template-columns:repeat(3,1fr); } }
+@media (min-width:900px) { .nx-cat-grid { grid-template-columns:repeat(6,1fr); } }
+.nx-cat-card { display:flex;flex-direction:column;align-items:center;background:#fff;border-radius:18px;border:2px solid #f0f0f0;padding:26px 14px;color:#333;box-shadow:0 2px 10px rgba(0,0,0,.04);transition:all .25s ease;gap:12px; }
+.nx-cat-card:hover { border-color:#C9954A;transform:translateY(-5px);box-shadow:0 14px 35px rgba(201,149,74,.2);color:#1C3D35; }
+.nx-cat-icon { width:64px;height:64px;background:linear-gradient(135deg,#1C3D35,#2d6054);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;box-shadow:0 6px 16px rgba(28,61,53,.25);transition:transform .25s;line-height:1; }
+.nx-cat-card:hover .nx-cat-icon { transform:scale(1.12) rotate(-5deg); }
+.nx-cat-name { font-size:12px;font-weight:700;color:#1C3D35;line-height:1.4;text-align:center; }
+.nx-cat-count { font-size:11px;font-weight:600;color:#C9954A;background:rgba(201,149,74,.1);padding:3px 12px;border-radius:12px; }
+
+/* Promo */
+.nx-promo-grid { display:grid;grid-template-columns:1fr;gap:20px; }
+@media (min-width:700px) { .nx-promo-grid { grid-template-columns:2fr 1fr; } }
+.nx-promo-card { border-radius:20px;padding:36px 32px;position:relative;overflow:hidden; }
+.nx-promo-card.green { background:linear-gradient(135deg,#1C3D35,#2d6054);color:white; }
+.nx-promo-card.gold { background:linear-gradient(135deg,#C9954A,#e8b06a);color:#1C3D35; }
+.nx-promo-card .promo-tag { font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:1.5px;opacity:.7;margin-bottom:10px; }
+.nx-promo-card h3 { font-size:22px;font-weight:800;margin-bottom:10px; }
+.nx-promo-card p { font-size:13px;opacity:.8;margin-bottom:20px;line-height:1.6; }
+.nx-promo-btn-white { display:inline-block;background:rgba(255,255,255,.2);color:#fff;padding:10px 22px;border-radius:25px;font-weight:700;font-size:13px;border:2px solid rgba(255,255,255,.4);transition:background .2s; }
+.nx-promo-btn-white:hover { background:rgba(255,255,255,.35);color:#fff; }
+.nx-promo-btn-dark { display:inline-block;background:#1C3D35;color:#fff;padding:10px 22px;border-radius:25px;font-weight:700;font-size:13px;transition:background .2s; }
+.nx-promo-btn-dark:hover { background:#132a24;color:#fff; }
+
+/* Brands */
+.nx-brands { background:#fafafa;border:1px solid #f0f0f0;border-radius:20px;padding:30px; }
+.nx-brand-list { display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px; }
+.nx-brand-chip { background:#fff;border:1.5px solid #eee;padding:10px 22px;border-radius:30px;font-size:13px;font-weight:700;color:#555;box-shadow:0 2px 6px rgba(0,0,0,.04);transition:all .2s; }
+.nx-brand-chip:hover { border-color:#C9954A;color:#1C3D35;box-shadow:0 4px 12px rgba(201,149,74,.18);transform:translateY(-2px); }
+
+/* Why */
+.nx-why-grid { display:grid;grid-template-columns:repeat(2,1fr);gap:16px; }
+@media (min-width:640px) { .nx-why-grid { grid-template-columns:repeat(4,1fr); } }
+.nx-why-card { background:#fff;border-radius:18px;border:1.5px solid #f0f0f0;padding:26px 18px;text-align:center;box-shadow:0 2px 10px rgba(0,0,0,.04);transition:transform .2s,box-shadow .2s; }
+.nx-why-card:hover { transform:translateY(-4px);box-shadow:0 10px 28px rgba(0,0,0,.08); }
+.nx-why-icon { font-size:32px;margin-bottom:14px;display:block;line-height:1; }
+.nx-why-card h4 { font-size:14px;font-weight:700;color:#1C3D35;margin-bottom:6px; }
+.nx-why-card p { font-size:12px;color:#999;line-height:1.6; }
+
+/* Info */
+.nx-info-grid { display:grid;grid-template-columns:1fr;gap:24px; }
+@media (min-width:768px) { .nx-info-grid { grid-template-columns:1fr 1fr; } }
+.nx-about-card { background:linear-gradient(135deg,#1C3D35,#0e2318);border-radius:20px;padding:36px 30px;color:white; }
+.nx-about-card h3 { font-size:22px;font-weight:800;margin-bottom:14px;color:#fff; }
+.nx-about-card p { font-size:14px;color:rgba(255,255,255,.75);line-height:1.8;margin-bottom:14px; }
+.nx-about-card .highlight { display:inline-block;background:rgba(201,149,74,.2);color:#C9954A;padding:4px 14px;border-radius:20px;font-size:12px;font-weight:700;margin-bottom:16px; }
+.nx-contact-card { background:#fff;border:1.5px solid #f0f0f0;border-radius:20px;padding:36px 30px;box-shadow:0 4px 16px rgba(0,0,0,.05); }
+.nx-contact-card h3 { font-size:22px;font-weight:800;color:#1C3D35;margin-bottom:20px; }
+.nx-contact-item { display:flex;align-items:flex-start;gap:14px;margin-bottom:18px; }
+.nx-contact-item .ci-icon { width:42px;height:42px;min-width:42px;background:rgba(201,149,74,.1);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:18px;line-height:1; }
+.nx-contact-item .ci-label { font-size:11px;font-weight:700;color:#C9954A;text-transform:uppercase;letter-spacing:.5px;margin-bottom:3px; }
+.nx-contact-item .ci-value { font-size:14px;color:#333;font-weight:500; }
+
+/* CTA Bottom */
+.nx-cta-bottom { background:linear-gradient(135deg,#C9954A,#e8b06a);border-radius:20px;padding:50px 36px;text-align:center;box-shadow:0 12px 40px rgba(201,149,74,.25); }
+.nx-cta-bottom h2 { font-size:28px;font-weight:800;color:#1C3D35;margin-bottom:12px; }
+.nx-cta-bottom p { font-size:15px;color:rgba(28,61,53,.75);margin-bottom:28px;line-height:1.7; }
+.nx-cta-btns { display:flex;gap:14px;justify-content:center;flex-wrap:wrap; }
+.nx-cta-btns .btn-dark { display:inline-flex;align-items:center;gap:8px;background:#1C3D35;color:#fff;padding:14px 30px;border-radius:30px;font-weight:700;font-size:14px;transition:transform .2s; }
+.nx-cta-btns .btn-dark:hover { background:#132a24;transform:translateY(-2px);color:#fff; }
+.nx-cta-btns .btn-wa { display:inline-flex;align-items:center;gap:8px;background:#25D366;color:#fff;padding:14px 30px;border-radius:30px;font-weight:700;font-size:14px;box-shadow:0 4px 14px rgba(37,211,102,.3);transition:transform .2s; }
+.nx-cta-btns .btn-wa:hover { background:#20ba5a;transform:translateY(-2px);color:#fff; }
+</style>
+
+<div class="nx">
+
+<div class="nx-hero">
+    <div class="badge">&#x1F43E; NexMart Pet Shop &middot; Tangerang Selatan</div>
+    <h1>Toko Hewan Peliharaan<br><span>Terlengkap &amp; Terpercaya</span></h1>
+    <p>Lebih dari 30 produk pilihan untuk kucing dan anjing kesayangan Anda. Pakan bergizi, camilan lezat, mainan seru, perawatan premium, dan aksesoris modern &mdash; semuanya ada di NexMart.</p>
+    <div class="nx-hero-btns">
+        <a href="{{store url='pet-shop.html'}}" class="btn-gold">&#x1F6D2; Belanja Sekarang</a>
+        <a href="{{store url='contact'}}" class="btn-outline">&#x1F4AC; Hubungi Kami</a>
+    </div>
+    <div class="nx-hero-stats">
+        <div><div class="stat-num">30+</div><div class="stat-lbl">Produk Pilihan</div></div>
+        <div><div class="stat-num">6</div><div class="stat-lbl">Kategori Lengkap</div></div>
+        <div><div class="stat-num">100%</div><div class="stat-lbl">Produk Original</div></div>
+        <div><div class="stat-num">24/7</div><div class="stat-lbl">Layanan WhatsApp</div></div>
+    </div>
+</div>
+
+<section>
+    <div class="sec-head">
+        <div class="sec-tag">&#x1F4E6; Kategori Produk</div>
+        <h2>Semua Kebutuhan Pet Anda Ada di Sini</h2>
+        <p>Temukan produk dari brand terpercaya dalam 6 kategori lengkap khusus hewan peliharaan</p>
+    </div>
+    <div class="nx-cat-grid">
+        <a href="{{store url='pet-shop/makanan-kucing.html'}}" class="nx-cat-card">
+            <div class="nx-cat-icon">&#x1F431;</div>
+            <div class="nx-cat-name">Makanan Kucing</div>
+            <div class="nx-cat-count">5 Produk</div>
+        </a>
+        <a href="{{store url='pet-shop/makanan-anjing.html'}}" class="nx-cat-card">
+            <div class="nx-cat-icon">&#x1F436;</div>
+            <div class="nx-cat-name">Makanan Anjing</div>
+            <div class="nx-cat-count">5 Produk</div>
+        </a>
+        <a href="{{store url='pet-shop/snack-treat-hewan.html'}}" class="nx-cat-card">
+            <div class="nx-cat-icon">&#x1F36C;</div>
+            <div class="nx-cat-name">Snack &amp; Treat</div>
+            <div class="nx-cat-count">5 Produk</div>
+        </a>
+        <a href="{{store url='pet-shop/mainan-hewan.html'}}" class="nx-cat-card">
+            <div class="nx-cat-icon">&#x1F3BE;</div>
+            <div class="nx-cat-name">Mainan Hewan</div>
+            <div class="nx-cat-count">5 Produk</div>
+        </a>
+        <a href="{{store url='pet-shop/perawatan-hewan.html'}}" class="nx-cat-card">
+            <div class="nx-cat-icon">&#x1F6C1;</div>
+            <div class="nx-cat-name">Perawatan Hewan</div>
+            <div class="nx-cat-count">5 Produk</div>
+        </a>
+        <a href="{{store url='pet-shop/aksesoris-hewan.html'}}" class="nx-cat-card">
+            <div class="nx-cat-icon">&#x1F380;</div>
+            <div class="nx-cat-name">Aksesoris Hewan</div>
+            <div class="nx-cat-count">5 Produk</div>
+        </a>
+    </div>
+</section>
+
+<section>
+    <div class="nx-promo-grid">
+        <div class="nx-promo-card green">
+            <div class="promo-tag">Promo Spesial</div>
+            <h3>Gratis Ongkos Kirim<br>Pembelian Pertama!</h3>
+            <p>Nikmati kemudahan belanja kebutuhan hewan peliharaan secara online dengan gratis ongkir untuk pembelian pertama ke seluruh wilayah Jabodetabek.</p>
+            <a href="{{store url='pet-shop.html'}}" class="nx-promo-btn-white">Belanja Sekarang &rarr;</a>
+        </div>
+        <div class="nx-promo-card gold">
+            <div class="promo-tag">Konsultasi Gratis</div>
+            <h3>Bingung Pilih Produk?</h3>
+            <p>Konsultasikan kebutuhan hewan peliharaan Anda langsung via WhatsApp. Kami siap membantu!</p>
+            <a href="https://wa.me/62895629350777" target="_blank" class="nx-promo-btn-dark">&#x1F4AC; Chat WhatsApp</a>
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class="sec-head">
+        <div class="sec-tag">Brand Resmi</div>
+        <h2>Produk dari Brand Terpercaya</h2>
+        <p>Kami hanya menjual produk original dari merek-merek terkemuka yang telah dipercaya jutaan pemilik hewan peliharaan</p>
+    </div>
+    <div class="nx-brands">
+        <div class="nx-brand-list">
+            <div class="nx-brand-chip">Royal Canin</div>
+            <div class="nx-brand-chip">Pedigree</div>
+            <div class="nx-brand-chip">Purina Pro Plan</div>
+            <div class="nx-brand-chip">Me-O</div>
+            <div class="nx-brand-chip">Bolt</div>
+            <div class="nx-brand-chip">SmartHeart</div>
+            <div class="nx-brand-chip">CIAO Churu</div>
+            <div class="nx-brand-chip">JerHigh</div>
+            <div class="nx-brand-chip">Temptations</div>
+            <div class="nx-brand-chip">Ganix</div>
+            <div class="nx-brand-chip">Veterinary Formula</div>
+            <div class="nx-brand-chip">Pet Republique</div>
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class="sec-head">
+        <div class="sec-tag">Keunggulan Kami</div>
+        <h2>Kenapa Belanja di NexMart?</h2>
+        <p>Kami berkomitmen memberikan pengalaman belanja produk hewan peliharaan yang terbaik</p>
+    </div>
+    <div class="nx-why-grid">
+        <div class="nx-why-card"><span class="nx-why-icon">&#x1F4E6;</span><h4>Produk Lengkap</h4><p>30+ pilihan produk dari 6 kategori untuk semua kebutuhan kucing &amp; anjing</p></div>
+        <div class="nx-why-card"><span class="nx-why-icon">&#x2705;</span><h4>100% Original</h4><p>Semua produk asli dan resmi langsung dari distributor terpercaya</p></div>
+        <div class="nx-why-card"><span class="nx-why-icon">&#x1F69A;</span><h4>Pengiriman Cepat</h4><p>Same-day tersedia untuk area Tangerang Selatan dan sekitarnya</p></div>
+        <div class="nx-why-card"><span class="nx-why-icon">&#x1F4AC;</span><h4>CS Responsif</h4><p>Tim kami siap 24/7 melalui WhatsApp untuk konsultasi dan pemesanan</p></div>
+        <div class="nx-why-card"><span class="nx-why-icon">&#x1F4B0;</span><h4>Harga Terjangkau</h4><p>Dapatkan produk premium dengan harga terbaik, mulai dari Rp 12.000</p></div>
+        <div class="nx-why-card"><span class="nx-why-icon">&#x1F512;</span><h4>Transaksi Aman</h4><p>Pembayaran melalui sistem terjamin dengan berbagai metode pilihan</p></div>
+        <div class="nx-why-card"><span class="nx-why-icon">&#x1F381;</span><h4>Bonus &amp; Hadiah</h4><p>Bonus menarik untuk setiap pembelian di atas nilai tertentu</p></div>
+        <div class="nx-why-card"><span class="nx-why-icon">&#x1F504;</span><h4>Garansi Produk</h4><p>Tidak puas? Kami jamin pengembalian atau penggantian produk Anda</p></div>
+    </div>
+</section>
+
+<section>
+    <div class="nx-info-grid">
+        <div class="nx-about-card">
+            <div class="highlight">Tentang NexMart</div>
+            <h3>Toko Hewan Peliharaan Pilihan Keluarga Indonesia</h3>
+            <p>NexMart Pet Shop lahir dari kecintaan kami yang mendalam terhadap hewan peliharaan. Kami memahami bahwa hewan peliharaan adalah bagian dari keluarga yang berharga, bukan sekadar hewan biasa.</p>
+            <p>Kami berkomitmen menyediakan produk pakan, camilan, mainan, perawatan, dan aksesoris berkualitas premium untuk mendukung kebahagiaan dan kesehatan optimal mereka.</p>
+            <a href="{{store url='about-us'}}" style="display:inline-flex;align-items:center;gap:8px;background:transparent;color:#C9954A;padding:11px 24px;border-radius:30px;font-weight:700;font-size:13px;border:2px solid rgba(201,149,74,.5);margin-top:4px;">Baca Selengkapnya &rarr;</a>
+        </div>
+        <div class="nx-contact-card">
+            <h3>&#x1F4CD; Informasi Toko</h3>
+            <div class="nx-contact-item">
+                <div class="ci-icon">&#x1F4CD;</div>
+                <div><div class="ci-label">Alamat</div><div class="ci-value">Kontrakkan H Sodikin, Tangerang Selatan, Banten</div></div>
+            </div>
+            <div class="nx-contact-item">
+                <div class="ci-icon">&#x1F4F1;</div>
+                <div><div class="ci-label">Nomor WhatsApp</div><div class="ci-value">0895-6293-50777</div></div>
+            </div>
+            <div class="nx-contact-item">
+                <div class="ci-icon">&#x1F550;</div>
+                <div><div class="ci-label">Jam Operasional</div><div class="ci-value">Setiap Hari &middot; 08.00 &mdash; 21.00 WIB</div></div>
+            </div>
+            <div class="nx-contact-item">
+                <div class="ci-icon">&#x1F69A;</div>
+                <div><div class="ci-label">Area Pengiriman</div><div class="ci-value">Jabodetabek &amp; Seluruh Indonesia</div></div>
+            </div>
+            <a href="https://wa.me/62895629350777" target="_blank" style="display:flex;align-items:center;justify-content:center;gap:8px;background:#25D366;color:#fff;padding:13px 20px;border-radius:30px;font-weight:700;font-size:14px;margin-top:8px;text-decoration:none;">&#x1F4AC; Chat via WhatsApp</a>
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class="nx-cta-bottom">
+        <h2>Siap Memanjakan Hewan Peliharaan Anda?</h2>
+        <p>Jangan biarkan hewan kesayangan Anda kekurangan nutrisi dan kasih sayang.<br>Temukan semua yang mereka butuhkan di NexMart Pet Shop sekarang!</p>
+        <div class="nx-cta-btns">
+            <a href="{{store url='pet-shop.html'}}" class="btn-dark">&#x1F6D2; Mulai Belanja</a>
+            <a href="https://wa.me/62895629350777" target="_blank" class="btn-wa">&#x1F4AC; Order via WhatsApp</a>
+        </div>
+    </div>
+</section>
+
+</div>
